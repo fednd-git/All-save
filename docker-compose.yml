@@ -1,0 +1,9 @@
+services:
+  backend:
+    build: ./backend
+    ports: ["3001:3001"]
+    environment:
+      WORKER_CONCURRENCY: "2"
+      ACCESS_TOKEN: ${ACCESS_TOKEN:-}
+      YTDLP_COOKIES_BASE64: ${YTDLP_COOKIES_BASE64:-}
+      YTDLP_PROXY: ${YTDLP_PROXY:-}

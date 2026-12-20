@@ -1,0 +1,8 @@
+node_modules/
+.next/
+dist/
+downloads/
+cookies/*.txt
+.env*
+!.env.example
+.venv/

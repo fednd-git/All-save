@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: all-save-backend
+    runtime: docker
+    rootDir: backend
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: ACCESS_TOKEN
+        sync: false
+      - key: YTDLP_COOKIES_BASE64
+        sync: false
+      - key: YTDLP_PROXY
+        sync: false
+      - key: ALLOWED_ORIGIN
+        sync: false
+      - key: WORKER_CONCURRENCY
+        value: "2"
